@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cy | developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Animation Canvas -->
+    <canvas id="particles"></canvas>
+
+    <!-- Main Content Container -->
+    <div class="container">
+        <!-- Logo/Symbol -->
+        <div class="logo">
+            <svg width="80" height="80" viewBox="0 0 80 80" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <circle cx="40" cy="40" r="35" stroke="white" stroke-width="1.5" opacity="0.8"/>
+                <circle cx="40" cy="40" r="25" stroke="white" stroke-width="1.5" opacity="0.6"/>
+                <circle cx="40" cy="40" r="15" stroke="white" stroke-width="1.5" opacity="0.4"/>
+                <circle cx="40" cy="40" r="3" fill="white" opacity="0.9"/>
+            </svg>
+        </div>
+
+        <!-- Name/Title -->
+        <h1 class="title">cy <span class="separator">|</span> developer</h1>
+
+        <!-- Social Icons -->
+        <div class="social-icons">
+            <a href="https://steamcommunity.com/id/yourprofile" target="_blank" class="icon-link" aria-label="Steam">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M16 2C8.268 2 2 8.268 2 16c0 6.069 3.849 11.229 9.238 13.184l4.302-6.004a4.498 4.498 0 01-1.54-.984 4.5 4.5 0 116.5-6.196l6.262 4.5A14 14 0 0016 2zm-5 17.5a3 3 0 100-6 3 3 0 000 6zm12-6a4 4 0 11-8 0 4 4 0 018 0zm-4-2.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5z" fill="white"/>
+                </svg>
+            </a>
+
+            <a href="https://open.spotify.com/user/yourusername" target="_blank" class="icon-link" aria-label="Spotify">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="16" cy="16" r="14" stroke="white" stroke-width="1.5"/>
+                    <path d="M11 13c2-1 6-1 8 0m-8 3c2-1 6-1 8 0m-7 3c1.5-0.5 4.5-0.5 6 0" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+            </a>
+
+            <a href="https://discord.com/users/youruserid" target="_blank" class="icon-link" aria-label="Discord Profile">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M26 7.5a24 24 0 00-6-1.8c-.3.5-.6 1-0.8 1.5a22 22 0 00-6.4 0A14 14 0 0012 5.7a24 24 0 00-6 1.8C3.5 12.5 2.5 17.4 3 22.2c2.5 1.8 4.9 2.9 7.2 3.6.6-.8 1.1-1.6 1.5-2.5-.8-.3-1.6-.7-2.3-1.1l.6-.5c4.4 2 9.2 2 13.5 0l.6.5c-.7.4-1.5.8-2.3 1.1.4.9.9 1.7 1.5 2.5 2.3-.7 4.7-1.8 7.2-3.6.5-5.5-.9-10.3-3.5-14.7zM11.5 19c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm9 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z" fill="white"/>
+                </svg>
+            </a>
+
+            <a href="https://discord.gg/yourserver" target="_blank" class="icon-link discord-server" aria-label="Discord Server">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M26 7.5a24 24 0 00-6-1.8c-.3.5-.6 1-0.8 1.5a22 22 0 00-6.4 0A14 14 0 0012 5.7a24 24 0 00-6 1.8C3.5 12.5 2.5 17.4 3 22.2c2.5 1.8 4.9 2.9 7.2 3.6.6-.8 1.1-1.6 1.5-2.5-.8-.3-1.6-.7-2.3-1.1l.6-.5c4.4 2 9.2 2 13.5 0l.6.5c-.7.4-1.5.8-2.3 1.1.4.9.9 1.7 1.5 2.5 2.3-.7 4.7-1.8 7.2-3.6.5-5.5-.9-10.3-3.5-14.7zM11.5 19c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4zm9 0c-1.2 0-2.2-1.1-2.2-2.4s1-2.4 2.2-2.4 2.2 1.1 2.2 2.4-1 2.4-2.2 2.4z" fill="white"/>
+                    <circle cx="24" cy="24" r="6" fill="#000" stroke="white" stroke-width="1.5"/>
+                    <path d="M22 24h4m-2-2v4" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+                </svg>
+            </a>
+        </div>
+    </div>
+
+    <!-- Music Controls -->
+    <div class="music-controls">
+        <button id="muteBtn" class="control-btn" aria-label="Mute/Unmute">
+            <svg class="icon-sound" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M10 4l-4 4H2v4h4l4 4V4zm5 8c0-1.5-1-3-2-3.5v7c1-.5 2-2 2-3.5z" fill="white"/>
+            </svg>
+            <svg class="icon-mute" width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg" style="display: none;">
+                <path d="M10 4l-4 4H2v4h4l4 4V4z" fill="white"/>
+                <path d="M14 7l5 5m0-5l-5 5" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+            </svg>
+        </button>
+
+        <input type="range" id="volumeSlider" class="volume-slider" min="0" max="100" value="50" aria-label="Volume">
+
+        <button id="prevBtn" class="control-btn" aria-label="Previous Track">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M12 5l-7 5 7 5V5zm0 0V5l5 5-5 5v-0" fill="white"/>
+            </svg>
+        </button>
+
+        <button id="nextBtn" class="control-btn" aria-label="Next Track">
+            <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M8 5l7 5-7 5V5zm0 0V5l-5 5 5 5v-0" fill="white"/>
+            </svg>
+        </button>
+
+        <div class="track-info" id="trackInfo">Track 1</div>
+    </div>
+
+    <!-- Audio Element -->
+    <audio id="bgMusic" loop>
+        <source src="music/track1.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
